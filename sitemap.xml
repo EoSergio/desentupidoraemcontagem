@@ -3,7 +3,7 @@
     <!-- Página Principal -->
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -11,31 +11,43 @@
     <!-- Páginas Internas de Serviços -->
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/esgoto.html</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/pias.html</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/ralos.html</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/vasos.html</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/caixa-gordura.html</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/predios.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://eosergio.github.io/desentupidoraemcontagem/servi%C3%A7os/prevenção.html</loc>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
